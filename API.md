@@ -1,6 +1,4 @@
-# Duo API
-
-## General remarks
+# General remarks
 
 ### Headers
 
@@ -30,7 +28,7 @@ Only four HTTP status codes are utilized in this API.
 
 - `500` -- The server encounters an error unrelated to the request.  The response will always be empty.
 
-## Endpoint specs
+# Endpoint specs
 
 The specs below describe the structure of the expected JSON request and response bodies.
 
