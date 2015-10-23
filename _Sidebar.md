@@ -1,4 +1,4 @@
-[Introduction](https://github.com/Idomeneus/duo-server/wiki/introduction)
+[Usage](https://github.com/Idomeneus/duo-server/wiki/introduction)
 
 API Endpoints
 * [GET /me](https://github.com/Idomeneus/duo-server/wiki/GET-me)
