@@ -1,12 +1,12 @@
-*Query Params*
+### Query Parameters
 - `category` only return questions belonging to a particular category
 
-*Request*
+### Request
 ```
 <Empty>
 ```
 
-*Response*
+### Response
 ```
 <TBD>
 ```
