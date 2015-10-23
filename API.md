@@ -5,7 +5,9 @@ All requests must include the following two headers.  As per the HTTP spec, head
 - `x-api-key: <your-key-here>` used to identify the client application
 - `duo-user: <private-user-key-here>` used to identify the user
 
-See the documentation for the `/me` endpoint below for obtaining a private user key.
+To obtain a private user key, perform a [`GET` request to `/me`](https://github.com/Idomeneus/duo-server/wiki/GET-me) with an empty value for the `duo-user` header.  The response will include a newly generated private user key.  The client application is responsible for storing this private key in a secure location.
+
+If an API request is made without either header, or the value of the header is invalid, a `400` error response will be given (see below).
 
 # Request and Response bodies
 
