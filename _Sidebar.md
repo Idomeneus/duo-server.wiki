@@ -1,5 +1,5 @@
 * [Introduction](https://github.com/Idomeneus/duo-server/wiki/introduction)
-* [API](https://github.com/Idomeneus/duo-server/wiki/API)
+* API Endpoints
  * [GET /me](https://github.com/Idomeneus/duo-server/wiki/GET-me)
  * [PUT /me](https://github.com/Idomeneus/duo-server/wiki/PUT-me)
  * [GET /user/{userid}](https://github.com/Idomeneus/duo-server/wiki/GET-user%5C%7Buserid%7D)
