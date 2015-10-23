@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/Idomeneus/duo-server/wiki)
+* [Introduction](https://github.com/Idomeneus/duo-server/wiki/introduction)
 * [API](https://github.com/Idomeneus/duo-server/wiki/API)
  * [GET /me](https://github.com/Idomeneus/duo-server/wiki/GET-me)
  * [PUT /me](https://github.com/Idomeneus/duo-server/wiki/PUT-me)
